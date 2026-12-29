@@ -1,0 +1,8 @@
+{
+  "topic": "Sum",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Accumulate [2,-7,5]",
+  "expect": "The sum is zero",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
