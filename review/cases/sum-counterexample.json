@@ -1,0 +1,8 @@
+{
+  "topic": "Sum",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Accumulate [2,-7,5]",
+  "expect": "The sum is zero",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
