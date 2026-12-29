@@ -1,0 +1,8 @@
+{
+  "topic": "Sorted merge",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Merge [1,4] and [2,3]",
+  "expect": "The result is [1,2,3,4]",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
