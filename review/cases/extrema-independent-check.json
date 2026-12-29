@@ -1,0 +1,8 @@
+{
+  "topic": "Extrema",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Find maximum and minimum in [-4,-1,-9]",
+  "expect": "The pair is -1 and -9",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
