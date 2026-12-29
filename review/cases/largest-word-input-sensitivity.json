@@ -1,0 +1,8 @@
+{
+  "topic": "Largest word",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Compare cat and dog with a trailing comma",
+  "expect": "The first tied longest word is cat",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
