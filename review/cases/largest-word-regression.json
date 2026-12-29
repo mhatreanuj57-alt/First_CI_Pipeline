@@ -1,0 +1,8 @@
+{
+  "topic": "Largest word",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Compare cat and dog with a trailing comma",
+  "expect": "The first tied longest word is cat",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
