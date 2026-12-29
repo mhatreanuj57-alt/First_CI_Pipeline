@@ -1,0 +1,8 @@
+{
+  "topic": "Sum",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Accumulate [2,-7,5]",
+  "expect": "The sum is zero",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
