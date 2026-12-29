@@ -1,0 +1,8 @@
+{
+  "topic": "Empty extrema",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Call find_max_min with an empty list",
+  "expect": "The call rejects the empty input",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
