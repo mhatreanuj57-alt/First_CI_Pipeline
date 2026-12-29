@@ -1,0 +1,8 @@
+{
+  "topic": "Anagram",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Compare Dormitory with Dirty room",
+  "expect": "The result is true ignoring spaces and case",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
