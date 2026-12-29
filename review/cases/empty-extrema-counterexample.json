@@ -1,0 +1,8 @@
+{
+  "topic": "Empty extrema",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Call find_max_min with an empty list",
+  "expect": "The call rejects the empty input",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
