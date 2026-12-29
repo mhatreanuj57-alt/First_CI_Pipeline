@@ -1,0 +1,8 @@
+{
+  "topic": "Bubble sort",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Sort [3,1,3,2]",
+  "expect": "The new list is [1,2,3,3]",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
