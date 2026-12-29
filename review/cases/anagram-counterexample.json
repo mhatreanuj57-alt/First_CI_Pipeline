@@ -1,0 +1,8 @@
+{
+  "topic": "Anagram",
+  "setup": "Use isolated Python calls without changing assignment files",
+  "exercise": "Compare Dormitory with Dirty room",
+  "expect": "The result is true ignoring spaces and case",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
