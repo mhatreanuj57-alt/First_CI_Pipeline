@@ -28,3 +28,9 @@ def test_inputs_unchanged_and_result_is_new():
     assert first == [1, 3] and second == [2, 4]
     assert result == [1, 2, 3, 4]
     assert result is not first and result is not second
+
+
+def test_preserve_duplicates_across_sorted_runs():
+    left, right = [-1, 2, 2], [2, 3]
+    result = merge_sorted_lists(left, right)
+    assert result == [-1, 2, 2, 2, 3] and left == [-1, 2, 2] and right == [2, 3]

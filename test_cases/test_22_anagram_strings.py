@@ -22,3 +22,8 @@ def test_empty_strings():
 def test_repeated_letters_and_different_lengths():
     assert is_anagram("aab", "abb") is False
     assert is_anagram("a", "aa") is False
+
+
+def test_count_repeated_letters_across_spaces():
+    word = "Dormitory dormitory"
+    assert is_anagram(word, "dirty room DIRTY ROOM")

@@ -27,3 +27,8 @@ def test_returns_new_list_without_mutating_input():
     assert original == [3, 1, 2]
     assert result == [1, 2, 3]
     assert result is not original
+
+
+def test_sort_repeated_negative_values():
+    values = [0, -2, 4, -2]
+    assert bubble_sort(values) == [-2, -2, 0, 4]

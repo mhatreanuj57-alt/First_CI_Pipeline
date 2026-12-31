@@ -23,3 +23,8 @@ def test_single_word():
 
 def test_empty_sentence():
     assert largest_word("") == ""
+
+
+def test_ignore_punctuation_only_tokens():
+    sentence = "!!! a (pear), plum"
+    assert largest_word(sentence) == "pear"
