@@ -25,3 +25,8 @@ def test_duplicates_and_floats():
 def test_empty_raises_value_error():
     with pytest.raises(ValueError):
         find_max_min([])
+
+
+def test_find_extrema_beyond_machine_integers():
+    large = 10**60
+    assert find_max_min([large, 0, -large]) == (large, -large)
