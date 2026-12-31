@@ -29,3 +29,8 @@ def test_identical_sets_return_new_set_without_mutation():
     assert result == {1, 2}
     assert result is not first and result is not second
     assert first == {1, 2} and second == {1, 2}
+
+
+def test_intersect_heterogeneous_hashable_values():
+    items = {"A", (1, 2), 5}
+    assert set_intersection(items, {(1, 2), "a"}) == {(1, 2)}

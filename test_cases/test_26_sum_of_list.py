@@ -24,3 +24,8 @@ def test_floats_and_unchanged_input():
     numbers = [1.5, 2.25, -0.75]
     assert sum_of_list(numbers) == 3.0
     assert numbers == [1.5, 2.25, -0.75]
+
+
+def test_retain_small_integers_after_cancellation():
+    large = 10**50
+    assert sum_of_list([large, 7, -large]) == 7

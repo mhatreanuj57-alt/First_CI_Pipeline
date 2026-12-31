@@ -28,3 +28,8 @@ def test_larger_digit_counts():
     assert is_armstrong(9474) is True
     assert is_armstrong(54748) is True
     assert is_armstrong(9475) is False
+
+
+def test_recognize_a_five_digit_armstrong_number():
+    value = 54748
+    assert is_armstrong(value) and not is_armstrong(value + 1)

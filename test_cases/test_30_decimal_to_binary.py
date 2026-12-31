@@ -32,3 +32,8 @@ def test_negative_raises_value_error():
         decimal_to_binary(-1)
     with pytest.raises(ValueError):
         decimal_to_binary(-10)
+
+
+def test_round_trip_a_sparse_binary_integer():
+    value = 2**70 + 5
+    assert decimal_to_binary(value) == "1" + "0" * 67 + "101"

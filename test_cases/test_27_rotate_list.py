@@ -29,3 +29,9 @@ def test_input_unchanged_and_new_list_even_without_rotation():
         assert result == items
         assert result is not items
     assert items == [1, 2, 3]
+
+
+def test_rotate_a_full_cycle_into_a_fresh_list():
+    items = [1, 2, 3]
+    result = rotate_list(items, -6)
+    assert result == items and result is not items
